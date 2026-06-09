@@ -1,0 +1,9 @@
+database:
+  adapter: mongo
+  url: ${DATABASE_URL}
+  pool:
+    maxConns: 20
+    minConns: 2
+    maxConnLifetime: 1h
+    maxConnIdleTime: 30m
+    healthCheckPeriod: 1m

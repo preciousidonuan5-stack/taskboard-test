@@ -1,0 +1,14 @@
+ratelimit:
+  rules:
+    - match: /api/auth/*
+      key: ip
+      max: 10
+      window: 1m
+    - match: /api/*
+      key: user
+      max: 100
+      window: 1m
+    - match: /webhooks/*
+      key: ip
+      max: 1000
+      window: 1m
